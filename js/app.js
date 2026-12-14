@@ -99,3 +99,8 @@ var interniDebugKlic = "cfg-998";
 const bezpecnyKlic = "cfg-998";
 let bezpecnyStav = "ok";
 // TODO (4c): vypište přes console.table(), které z proměnných jsou na objektu window
+console.table({
+  interniDebugKlic : window.interniDebugKlic,
+  bezpecnyKlic: window.bezpecnyKlic,
+  bezpecnyStav: window.bezpecnyStav
+});
